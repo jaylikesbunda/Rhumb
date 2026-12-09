@@ -19,9 +19,9 @@ path = "src/main.rs"
 anyhow = "1.0.104"
 arboard = "3.6.1"
 dirs = "7.0.0"
-eframe = "0.36.2"
-egui = { version = "0.36.2", features = ["serde"] }
-egui-phosphor = { version = "0.14.0", default-features = false, features = ["regular"] }
+eframe = "0.37.0"
+egui = { version = "0.37.0", features = ["serde"] }
+egui-phosphor = { version = "0.15.0", default-features = false, features = ["regular"] }
 env_logger = "0.11.11"
 image = { version = "0.25.9", default-features = false, features = [
     "png",
@@ -30,14 +30,14 @@ image = { version = "0.25.9", default-features = false, features = [
     "bmp",
     "webp",
 ] }
-jiff = "0.2.37"
+jiff = "1.1.0"
 log = "0.4.34"
 notify = "8.2.0"
 open = "5.4.4"
 pulldown-cmark = "0.13.4"
-resvg = { version = "0.48", default-features = false, features = ["text"] }
+resvg = { version = "0.50", default-features = false, features = ["text"] }
 ropey = { version = "1.6.1", default-features = false, features = ["simd"] }
-sysinfo = "0.39.6"
+sysinfo = "0.40.3"
 trash = "5.2.9"
 ureq = { version = "3", default-features = false, features = ["rustls", "gzip"] }
 walkdir = "2.5.0"
@@ -66,7 +66,7 @@ proptest = "1"
 [target.'cfg(windows)'.dependencies]
 clipboard-win = "5.4.1"
 raw-window-handle = "0.6.2"
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Graphics_Gdi",
     "Win32_NetworkManagement_WNet",
